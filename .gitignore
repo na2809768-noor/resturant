@@ -1,0 +1,30 @@
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+**/vendor/
+**/node_modules/
+
+# Laravel logs and cache
+**/storage/logs/*
+**/storage/framework/cache/*
+**/storage/framework/sessions/*
+**/storage/framework/views/*
+**/bootstrap/cache/*.php
+
+# Local databases
+**/database/*.sqlite
+**/database/*.sqlite-*
+
+# Build and editor files
+**/public/build/
+.DS_Store
+Thumbs.db
+
+/frontend/dashboard/ /git /notepad
+/frontend/dashboard/
+/git
+/notepad
